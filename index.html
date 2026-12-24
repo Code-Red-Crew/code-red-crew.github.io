@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>TLD Interactive Map</title>
+    <meta
+      name="description"
+      content="Home of TLD Interactive Map, a free fan-made interactive map for The Long Dark, by Code Red Crew."
+    />
+    <link rel="canonical" href="https://code-red-crew.github.io/" />
+    <meta name="theme-color" content="#161d22" />
+    <!-- Search engines take the icon and the name of every page under this address from here. -->
+    <link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "name": "TLD Interactive Map",
+        "alternateName": "Code Red Crew",
+        "url": "https://code-red-crew.github.io/"
+      }
+    </script>
+    <meta property="og:site_name" content="TLD Interactive Map" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://code-red-crew.github.io/" />
+    <meta property="og:title" content="TLD Interactive Map" />
+    <meta property="og:description" content="Fan-made interactive map for The Long Dark." />
+    <meta
+      property="og:image"
+      content="https://code-red-crew.github.io/TLDInteractiveMap/social-preview.jpg"
+    />
+    <style>
+      @font-face {
+        font-family: 'Big Shoulders Display';
+        font-weight: 800;
+        font-display: swap;
+        src: url('/big-shoulders-display.woff2') format('woff2');
+      }
+
+      body {
+        display: grid;
+        grid-template-columns: minmax(20rem, 34rem) 1fr;
+        min-height: 100dvh;
+        margin: 0;
+        background: #161d22;
+        color: #e4ddcf;
+        font:
+          1.05rem/1.5 'IBM Plex Sans',
+          system-ui,
+          sans-serif;
+      }
+
+      main {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        justify-content: center;
+        padding: 2.5rem clamp(1.5rem, 5vw, 4rem);
+      }
+
+      h1 {
+        margin: 1.25rem 0;
+        font: 800 clamp(3.6rem, 8vw, 6.4rem) / 0.88 'Big Shoulders Display', 'Arial Narrow', sans-serif;
+        text-transform: uppercase;
+      }
+
+      p {
+        margin: 0 0 1.75rem;
+      }
+
+      main > a {
+        padding: 0.85rem 1.5rem;
+        background: #e2642f;
+        box-shadow: 3px 3px 0 #0d1215;
+        color: #0d1215;
+        font-weight: 600;
+        text-decoration: none;
+      }
+
+      main > a:hover {
+        background: #e4ddcf;
+      }
+
+      :focus-visible {
+        outline: 2px solid #e4ddcf;
+        outline-offset: 3px;
+      }
+
+      footer {
+        margin-top: 2.5rem;
+        color: #a49c8e;
+        font-size: 0.85rem;
+      }
+
+      footer p {
+        margin: 0 0 0.5rem;
+      }
+
+      .map {
+        border-left: 8px solid #0d1215;
+        background: #cec3aa url('/map.webp') center / cover;
+      }
+
+      @media (max-width: 700px) {
+        body {
+          grid-template-columns: 1fr;
+          grid-template-rows: 1fr 35dvh;
+        }
+
+        .map {
+          border-top: 8px solid #0d1215;
+          border-left: 0;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <img src="/favicon.svg" width="72" height="72" alt="" />
+      <h1>TLD Interactive Map</h1>
+      <p>Free, fan-made interactive map for The Long Dark, by Code Red Crew.</p>
+      <a href="/TLDInteractiveMap/">Open the map</a>
+      <footer>
+        <p>
+          Fan-made map. TLD Interactive Map is an independent project and has not been authorized,
+          sponsored, or otherwise approved by Hinterland Studio Inc.
+        </p>
+        <p>
+          The Long Dark is a trademark of Hinterland Studio Inc., registered in the United States and
+          other countries.
+        </p>
+      </footer>
+    </main>
+    <div class="map" aria-hidden="true"></div>
+  </body>
+</html>
