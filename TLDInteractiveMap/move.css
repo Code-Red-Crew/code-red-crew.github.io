@@ -1,0 +1,58 @@
+:root {
+  color-scheme: dark;
+  background: #161d22;
+  color: #e4ddcf;
+  font:
+    1.05rem/1.6 system-ui,
+    sans-serif;
+}
+
+body {
+  margin: 0;
+}
+
+main {
+  max-width: 36rem;
+  margin: 0 auto;
+  padding: 3rem 1.25rem;
+}
+
+h1 {
+  margin: 0;
+  font-size: 1.9rem;
+  line-height: 1.2;
+}
+
+a {
+  color: #e2642f;
+}
+
+button {
+  margin: 0 0.5rem 0.5rem 0;
+  padding: 0.7rem 1.1rem;
+  border: 0;
+  background: #e2642f;
+  color: #0d1215;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+a:hover {
+  color: #e4ddcf;
+}
+
+button:hover {
+  background: #e4ddcf;
+}
+
+:focus-visible {
+  outline: 2px solid #e4ddcf;
+  outline-offset: 3px;
+}
+
+footer {
+  margin-top: 2.5rem;
+  color: #a49c8e;
+  font-size: 0.85rem;
+}
