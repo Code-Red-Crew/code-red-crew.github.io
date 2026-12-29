@@ -1,0 +1,7 @@
+# Search engines read this file only here, at the root. Nothing is blocked.
+User-agent: *
+Allow: /
+
+# The same list of pages under two names.
+Sitemap: https://code-red-crew.github.io/TLDInteractiveMap/sitemap.xml
+Sitemap: https://code-red-crew.github.io/TLDInteractiveMap/sitemap_index.xml
