@@ -2,6 +2,9 @@
 User-agent: *
 Allow: /
 
-# The same list of pages under two names.
+# The same list of pages, from the map and as copies here.
 Sitemap: https://code-red-crew.github.io/TLDInteractiveMap/sitemap.xml
 Sitemap: https://code-red-crew.github.io/TLDInteractiveMap/sitemap_index.xml
+Sitemap: https://code-red-crew.github.io/sitemap.xml
+Sitemap: https://code-red-crew.github.io/sitemap_index.xml
+Sitemap: https://code-red-crew.github.io/sitemap.txt
